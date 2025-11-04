@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Your Trip | ExploreEase Travels</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav>
+    <a href="index.html">Home</a>
+    <a href="packages.html">Packages</a>
+    <a href="booking.html" class="active">Booking</a>
+    <a href="profile.html">Profile</a>
+    <a href="login.html">Login</a>
+    <a href="payment.html">Payment</a>
+</nav>
+
+<div class="container">
+    <h1>📝 Book Your Trip</h1>
+    <form id="bookingForm">
+        <div class="form-group">
+            <label for="destination">Destination:</label>
+            <input type="text" id="destination" name="destination" placeholder="e.g. Goa" required>
+        </div>
+        <div class="form-group">
+            <label for="date">Travel Date:</label>
+            <input type="date" id="date" name="date" required>
+        </div>
+        <div class="form-group">
+            <label for="people">Number of Travelers:</label>
+            <input type="number" id="people" name="people" min="1" value="1" required>
+        </div>
+        <button type="submit" class="btn">Book Now</button>
+    </form>
+</div>
+
+<footer>
+    © 2025 ExploreEase Travels. All rights reserved.
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
